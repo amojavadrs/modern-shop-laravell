@@ -1,0 +1,1 @@
+console.log('Modern Shop App Loaded');

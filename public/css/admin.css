@@ -1,0 +1,88 @@
+/* ===== استایل‌های پنل مدیریت ===== */
+
+body { font-family: 'Vazirmatn', sans-serif; background-color: #f8f9fa; }
+
+/* سایدبار */
+.sidebar {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #0d6efd 0%, #0a58ca 100%);
+    color: white;
+}
+.sidebar .nav-link {
+    color: rgba(255,255,255,0.8);
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 0.25rem;
+    transition: all 0.2s;
+}
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background-color: rgba(255,255,255,0.15);
+    color: white;
+}
+.sidebar .nav-link i { margin-left: 0.5rem; width: 20px; }
+
+/* کارت‌های آمار */
+.stat-card { height: 100%; }
+.stat-card .card-body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== تقویم شمسی ===== */
+.pdp-overlay{position:fixed;inset:0;z-index:1050;display:none}
+.pdp-popup{position:absolute;z-index:1051;background:#fff;border:1px solid #e5e7eb;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.15);width:300px;font-family:'Vazirmatn',sans-serif;display:none;overflow:hidden}
+.pdp-header{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;background:#4F46E5;color:#fff}
+.pdp-header button{background:none;border:none;color:#fff;font-size:1.1rem;cursor:pointer;padding:2px 8px;border-radius:6px}
+.pdp-header button:hover{background:rgba(255,255,255,.2)}
+.pdp-title{font-weight:700;cursor:pointer;user-select:none}
+.pdp-weekdays,.pdp-days{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;padding:8px}
+.pdp-weekdays span{text-align:center;font-size:.75rem;color:#6b7280;font-weight:600;padding:4px 0}
+.pdp-days button{aspect-ratio:1;border:none;background:none;border-radius:8px;cursor:pointer;font-size:.875rem;color:#1f2937;transition:all .15s}
+.pdp-days button:hover{background:#eef2ff}
+.pdp-days button.empty{visibility:hidden;cursor:default}
+.pdp-days button.today{border:1px solid #4F46E5}
+.pdp-days button.selected{background:#4F46E5;color:#fff;font-weight:700}
+.pdp-footer{border-top:1px solid #e5e7eb;padding:10px 12px;background:#f9fafb}
+.pdp-time{display:flex;align-items:center;justify-content:center;gap:6px;margin-bottom:8px}
+.pdp-time label{font-size:.8rem;color:#6b7280}
+.pdp-time input{width:52px;text-align:center;border:1px solid #d1d5db;border-radius:6px;padding:4px;font-size:.875rem}
+.pdp-actions{display:flex;gap:6px}
+.pdp-actions button{flex:1;border:none;border-radius:6px;padding:6px;font-size:.8rem;font-weight:600;cursor:pointer}
+.pdp-btn-clear{background:#fee2e2;color:#991b1b}
+.pdp-btn-clear:hover{background:#fecaca}
+.pdp-btn-today{background:#e0e7ff;color:#3730a3}
+.pdp-btn-today:hover{background:#c7d2fe}
+.pdp-btn-ok{background:#4F46E5;color:#fff}
+.pdp-btn-ok:hover{background:#4338ca}
+.pdp-view-months,.pdp-view-years{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:8px;max-height:220px;overflow-y:auto}
+.pdp-view-months button,.pdp-view-years button{border:none;background:none;padding:8px 4px;border-radius:6px;cursor:pointer;font-size:.85rem}
+.pdp-view-months button:hover,.pdp-view-years button:hover{background:#eef2ff}
+.pdp-view-months button.selected,.pdp-view-years button.selected{background:#4F46E5;color:#fff}
+
+/* ===== Dark Mode پنل مدیریت ===== */
+[data-bs-theme="dark"] body { background-color: #16191c; }
+[data-bs-theme="dark"] .bg-white { background-color: #212529 !important; }
+[data-bs-theme="dark"] .bg-light { background-color: #2b3035 !important; }
+[data-bs-theme="dark"] .table-light { --bs-table-bg: #2b3035; --bs-table-color: #dee2e6; }
+[data-bs-theme="dark"] .navbar-light { background-color: #212529 !important; }
+[data-bs-theme="dark"] .navbar-light .navbar-text { color: #dee2e6; }
+[data-bs-theme="dark"] .modal-content { background-color: #212529; }
+[data-bs-theme="dark"] .pdp-popup { background: #212529; border-color: #343a40; }
+[data-bs-theme="dark"] .pdp-days button { color: #dee2e6; }
+[data-bs-theme="dark"] .pdp-footer { background: #2b3035; border-color: #343a40; }
+
+/* انیمیشن Toast */
+@keyframes slideInLeft {
+    from { transform: translateX(-100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+/* کارت فروش ماهانه (گرادیانی) */
+.monthly-sales-card {
+    background: linear-gradient(135deg, #0d6efd 0%, #6610f2 100%);
+    color: #fff;
+}
+.monthly-sales-card h6 { color: rgba(255,255,255,.85); }
